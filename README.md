@@ -12,7 +12,7 @@ Aberto a estágio remoto em back-end.
 
 ### Atualmente
 
-Estudando **Java, SQL e integração com banco de dados**.
+Estudando **Java, Spring Boot, React e Node.js**
 
 Construindo projetos para transformar fundamentos de programação em sistemas aplicáveis a problemas reais.
 
